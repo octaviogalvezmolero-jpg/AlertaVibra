@@ -8,13 +8,14 @@
   <link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <!-- BARRA DE NAVEGACIÓN -->
   <header class="navbar">
     <div class="container nav-content">
       <a href="index.html" class="brand">
         <span class="brand-icon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <line x1="4" y1="10" x2="4" y2="14"></line>
             <line x1="8" y1="7" x2="8" y2="17"></line>
             <line x1="12" y1="4" x2="12" y2="20"></line>
@@ -32,11 +33,11 @@
   </header>
 
   <!-- PANTALLA DE CONFIRMACIÓN -->
-  <main class="confirm-section">
+  <main id="contenido" tabindex="-1" class="confirm-section">
     <div class="container">
       <div class="confirm-card">
         <div class="check-circle-large" aria-hidden="true">
-          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <svg aria-hidden="true" focusable="false" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>
         </div>
@@ -47,13 +48,13 @@
           Hemos recibido tus datos de demostración correctamente. Pronto nos pondremos en contacto contigo para mostrarte cómo AlertaVibra transforma la seguridad inclusiva.
         </p>
 
-        <div id="confirm-summary" class="confirm-summary is-hidden">
+        <div id="confirm-summary" role="status" class="confirm-summary is-hidden">
           <div><strong>Nombre:</strong> <span id="user-name"></span></div>
           <div><strong>Correo electrónico:</strong> <span id="user-email"></span></div>
         </div>
 
         <div class="status-pill-recorded confirm-pill">
-          <span class="status-dot"></span> Registro completado en esta demo
+          <span class="status-dot" aria-hidden="true"></span> Registro completado en esta demo
         </div>
 
         <div class="confirm-actions">
@@ -64,6 +65,14 @@
       </div>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span class="brand-name">AlertaVibra<span class="dot">.</span></span>
+      <p>Proyecto académico · HCI for UX Design (UPC). Entorno demostrativo, sin conexión a sistemas de emergencia.</p>
+      <a href="#contenido">Volver al inicio <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
 
 
   <script src="../js/main.js"></script>
