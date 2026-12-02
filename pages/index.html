@@ -8,13 +8,14 @@
   <link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <!-- BARRA DE NAVEGACIÓN -->
   <header class="navbar">
     <div class="container nav-content">
       <a href="#" class="brand">
         <span class="brand-icon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <line x1="4" y1="10" x2="4" y2="14"></line>
             <line x1="8" y1="7" x2="8" y2="17"></line>
             <line x1="12" y1="4" x2="12" y2="20"></line>
@@ -25,7 +26,7 @@
         <span class="brand-name">AlertaVibra<span class="dot">.</span></span>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Principal">
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#para-quien">Para quién</a>
         <a href="#simulador">Tipos de alerta</a>
@@ -38,6 +39,8 @@
       </a>
     </div>
   </header>
+
+  <main id="contenido" tabindex="-1">
 
   <!-- SECCIÓN HERO -->
   <section class="hero">
@@ -55,11 +58,11 @@
             Experimenta una alerta <span>&rarr;</span>
           </a>
           <a href="#como-funciona" class="btn-link">
-            <span class="play-icon">&#9654;</span> Así funciona
+            <span class="play-icon"><span aria-hidden="true">&#9654;</span></span> Así funciona
           </a>
         </div>
         <p class="hero-footnote">
-          &#128737; Diseñado para personas. Pensado para todos.
+          <span aria-hidden="true">&#128737;</span> Diseñado para personas. Pensado para todos.
         </p>
       </div>
 
@@ -69,7 +72,7 @@
 
         <!-- Tarjeta flotante izquierda -->
         <div class="floating-card card-left">
-          <div class="fc-icon">{0}</div>
+          <div class="fc-icon"><svg class="icon-vibra" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="18" rx="2"></rect><path d="M4 8v8M20 8v8M1.5 10.5v3M22.5 10.5v3"></path></svg></div>
           <div>
             <strong>Una alerta que sientes</strong>
             <span>Vibraciones personalizadas</span>
@@ -84,7 +87,7 @@
           <div class="phone-notch"></div>
           <div class="phone-status">
             <span>9:41</span>
-            <span>••••</span>
+            <span aria-hidden="true">••••</span>
           </div>
           <div class="phone-header">
             <span class="phone-brand">||| AlertaVibra</span>
@@ -92,7 +95,7 @@
           </div>
           <div class="phone-body">
             <div class="alert-circle warning">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
+              <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
                 <polyline points="2 12 6 12 9 6 13 18 16 12 22 12"></polyline>
               </svg>
             </div>
@@ -105,23 +108,23 @@
             </div>
             <small class="wave-caption">Patrón de vibración: Sismo</small>
 
-            <div class="location-pill">● Campus Central - Zona A</div>
+            <div class="location-pill"><span aria-hidden="true">●</span> Campus Central - Zona A</div>
 
-            <button type="button" class="phone-btn-safe">&#10003; Estoy a salvo</button>
+            <button type="button" class="phone-btn-safe"><span aria-hidden="true">&#10003;</span> Estoy a salvo</button>
             <button type="button" class="phone-btn-help">Necesito ayuda</button>
           </div>
         </div>
 
         <!-- Tarjeta flotante derecha -->
         <div class="floating-card card-right">
-          <div class="fc-icon green">&#10003;</div>
+          <div class="fc-icon green"><span aria-hidden="true">&#10003;</span></div>
           <div>
             <strong>Conectados, más seguros</strong>
             <span>Tu tranquilidad también llega a ellos</span>
           </div>
         </div>
 
-        <div class="bottom-pill">● Una señal. Muchas formas de percibirla.</div>
+        <div class="bottom-pill"><span aria-hidden="true">●</span> Una señal. Muchas formas de percibirla.</div>
       </div>
     </div>
 
@@ -129,10 +132,10 @@
     <div class="hero-bar">
       <div class="container hero-bar-grid">
         <span class="bar-label">ACCESIBILIDAD DESDE EL PRIMER MOMENTO</span>
-        <div class="bar-item">{0} Alertas hápticas</div>
-        <div class="bar-item">&#128065; Señales visuales</div>
-        <div class="bar-item">&#128101; Contactos de confianza</div>
-        <div class="bar-item">&#127970; Entornos inclusivos</div>
+        <div class="bar-item"><svg class="icon-vibra" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="18" rx="2"></rect><path d="M4 8v8M20 8v8M1.5 10.5v3M22.5 10.5v3"></path></svg> Alertas hápticas</div>
+        <div class="bar-item"><span aria-hidden="true">&#128065;</span> Señales visuales</div>
+        <div class="bar-item"><span aria-hidden="true">&#128101;</span> Contactos de confianza</div>
+        <div class="bar-item"><span aria-hidden="true">&#127970;</span> Entornos inclusivos</div>
       </div>
     </div>
   </section>
@@ -146,13 +149,13 @@
         <p class="sim-desc">
           Explora cómo se recibe una alerta y cómo tu respuesta conecta con quienes te cuidan.
         </p>
-        <p class="sim-note">&#128737; Simulación segura. No activa alarmas reales ni envía notificaciones.</p>
+        <p class="sim-note"><span aria-hidden="true">&#128737;</span> Simulación segura. No activa alarmas reales ni envía notificaciones.</p>
 
         <!-- Pestañas -->
-        <div class="sim-tabs">
-          <button type="button" class="tab active" data-profile="PERSONAL">Personal</button>
-          <button type="button" class="tab" data-profile="FAMILIAR">Familiar</button>
-          <button type="button" class="tab" data-profile="INSTITUCIÓN">Institución</button>
+        <div class="sim-tabs" role="tablist" aria-label="Perfil del simulador">
+          <button type="button" role="tab" id="tab-personal" class="tab active" data-profile="PERSONAL" aria-selected="true" aria-controls="sim-preview-card" tabindex="0">Personal</button>
+          <button type="button" role="tab" id="tab-familiar" class="tab" data-profile="FAMILIAR" aria-selected="false" aria-controls="sim-preview-card" tabindex="-1">Familiar</button>
+          <button type="button" role="tab" id="tab-institucion" class="tab" data-profile="INSTITUCIÓN" aria-selected="false" aria-controls="sim-preview-card" tabindex="-1">Institución</button>
         </div>
 
         <div class="form-group">
@@ -174,7 +177,7 @@
             </select>
           </div>
           <label class="toggle-wrap" for="night-mode">
-            <span class="toggle-label">&#9790; Modo nocturno</span>
+            <span class="toggle-label"><span aria-hidden="true">&#9790;</span> Modo nocturno</span>
             <span class="switch">
               <input type="checkbox" id="night-mode" />
               <span class="slider"></span>
@@ -189,16 +192,17 @@
 
       <!-- Pantalla de Vista Previa del Simulador -->
       <div class="simulator-preview">
-        <div id="sim-preview-card" class="sim-card">
+        <div id="sim-status" class="sr-only" role="status" aria-live="polite"></div>
+        <div id="sim-preview-card" class="sim-card" role="tabpanel" aria-labelledby="tab-personal">
           <div class="sim-card-top">
-            <span>||| AlertaVibra</span>
+            <span><span aria-hidden="true">|||</span> AlertaVibra</span>
             <span id="sim-profile-tag" class="sim-tag">SIMULADOR · PERSONAL</span>
           </div>
 
           <!-- VISTA 1: ALERTA ACTIVA -->
           <div id="sim-state-alert" class="sim-card-body">
             <div class="alert-circle warning large">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
+              <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
                 <polyline points="2 12 6 12 9 6 13 18 16 12 22 12"></polyline>
               </svg>
             </div>
@@ -211,14 +215,14 @@
             </div>
             <small id="sim-wave-caption" class="wave-caption">Tres pulsos largos · Intensidad media</small>
 
-            <button type="button" id="btn-estoy-a-salvo" class="phone-btn-safe wide">&#10003; Estoy a salvo</button>
+            <button type="button" id="btn-estoy-a-salvo" class="phone-btn-safe wide"><span aria-hidden="true">&#10003;</span> Estoy a salvo</button>
             <button type="button" id="btn-necesito-ayuda" class="phone-btn-help danger">Necesito ayuda</button>
           </div>
 
           <!-- VISTA 2: CONFIRMACIÓN ESTOY A SALVO (CHECK GRANDE) -->
           <div id="sim-state-safe" class="sim-card-body is-hidden">
             <div class="check-circle-large" aria-hidden="true">
-              <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true" focusable="false" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
             </div>
@@ -231,7 +235,7 @@
           </div>
 
           <div class="sim-card-footer">
-            &#128737; Entorno demostrativo · Sin conexión a sistemas de emergencia
+            <span aria-hidden="true">&#128737;</span> Entorno demostrativo · Sin conexión a sistemas de emergencia
           </div>
         </div>
       </div>
@@ -254,38 +258,38 @@
       <div class="steps-grid">
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">&#128241;</div>
+            <div class="step-icon"><span aria-hidden="true">&#128241;</span></div>
             <span class="step-num">01</span>
           </div>
           <h3>Recibe la señal</h3>
           <p>La alerta de tu institución llega a tu dispositivo en el momento en que se activa.</p>
-          <div class="step-footer">&#10003; Información en tiempo real</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> Información en tiempo real</div>
         </article>
 
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">{0}</div>
+            <div class="step-icon"><svg class="icon-vibra" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="18" rx="2"></rect><path d="M4 8v8M20 8v8M1.5 10.5v3M22.5 10.5v3"></path></svg></div>
             <span class="step-num">02</span>
           </div>
           <h3>Siéntela a tu manera</h3>
           <p>Vibraciones y señales visuales diferentes para cada emergencia, adaptadas a ti.</p>
-          <div class="step-footer">&#10003; Tu alerta, tu configuración</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> Tu alerta, tu configuración</div>
         </article>
 
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">&#128737;</div>
+            <div class="step-icon"><span aria-hidden="true">&#128737;</span></div>
             <span class="step-num">03</span>
           </div>
           <h3>Responde y conecta</h3>
           <p>Confirma que estás a salvo o pide ayuda. Tu institución y tus contactos sabrán cómo estás.</p>
-          <div class="step-footer">&#10003; La tranquilidad se comparte</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> La tranquilidad se comparte</div>
         </article>
       </div>
 
       <div class="info-banner">
         <div>
-          <strong>&#128065; Más allá del sonido</strong> &nbsp; Una alarma tradicional se escucha. <strong>AlertaVibra también se ve y se siente.</strong>
+          <strong><span aria-hidden="true">&#128065;</span> Más allá del sonido</strong> &nbsp; Una alarma tradicional se escucha. <strong>AlertaVibra también se ve y se siente.</strong>
         </div>
         <a href="#simulador" class="banner-link">Descubre la diferencia &rarr;</a>
       </div>
@@ -308,38 +312,38 @@
       <div class="steps-grid">
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">{0}</div>
+            <div class="step-icon"><svg class="icon-vibra" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="18" rx="2"></rect><path d="M4 8v8M20 8v8M1.5 10.5v3M22.5 10.5v3"></path></svg></div>
             <span class="step-num">01</span>
           </div>
           <h3>Personas sordas o con baja audición</h3>
           <p>Reciben alertas mediante patrones de vibración diferenciados e indicadores visuales claros, sin depender de alarmas sonoras para actuar a tiempo.</p>
-          <div class="step-footer">&#10003; Autonomía y respuesta rápida</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> Autonomía y respuesta rápida</div>
         </article>
 
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">&#128101;</div>
+            <div class="step-icon"><span aria-hidden="true">&#128101;</span></div>
             <span class="step-num">02</span>
           </div>
           <h3>Familias y contactos de confianza</h3>
           <p>Reciben confirmación inmediata cuando marcas que estás a salvo o envías una solicitud de ayuda durante una situación de riesgo.</p>
-          <div class="step-footer">&#10003; Tranquilidad compartida</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> Tranquilidad compartida</div>
         </article>
 
         <article class="step-card">
           <div class="step-top">
-            <div class="step-icon">&#127970;</div>
+            <div class="step-icon"><span aria-hidden="true">&#127970;</span></div>
             <span class="step-num">03</span>
           </div>
           <h3>Instituciones y espacios seguros</h3>
           <p>Universidades, oficinas y centros públicos que integran protocolos de evacuación accesibles para garantizar que nadie quede desinformado.</p>
-          <div class="step-footer">&#10003; Protocolos sin barreras</div>
+          <div class="step-footer"><span aria-hidden="true">&#10003;</span> Protocolos sin barreras</div>
         </article>
       </div>
 
       <div class="info-banner">
         <div>
-          <strong>&#128101; Tres vistas conectadas</strong> &nbsp; Explora cómo interactúan los perfiles <strong>Personal, Familiar e Institución</strong> en tiempo real.
+          <strong><span aria-hidden="true">&#128101;</span> Tres vistas conectadas</strong> &nbsp; Explora cómo interactúan los perfiles <strong>Personal, Familiar e Institución</strong> en tiempo real.
         </div>
         <a href="#simulador" class="banner-link">Probar en el simulador &rarr;</a>
       </div>
@@ -360,22 +364,22 @@
 
       <div class="compat-cards">
         <div class="mini-card">
-          <div class="mini-icon">&#128241;</div>
+          <div class="mini-icon"><span aria-hidden="true">&#128241;</span></div>
           <h4>Android e iOS</h4>
           <span>Aplicación en desarrollo</span>
         </div>
         <div class="mini-card">
-          <div class="mini-icon">{0}</div>
+          <div class="mini-icon"><svg class="icon-vibra" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="18" rx="2"></rect><path d="M4 8v8M20 8v8M1.5 10.5v3M22.5 10.5v3"></path></svg></div>
           <h4>Accesorios hápticos</h4>
           <span>Compatibilidad por confirmar</span>
         </div>
         <div class="mini-card">
-          <div class="mini-icon">&#128065;</div>
+          <div class="mini-icon"><span aria-hidden="true">&#128065;</span></div>
           <h4>Luces inteligentes</h4>
           <span>Integración prevista</span>
         </div>
         <div class="mini-card">
-          <div class="mini-icon">&#9790;</div>
+          <div class="mini-icon"><span aria-hidden="true">&#9790;</span></div>
           <h4>Modo nocturno</h4>
           <span>Una experiencia adaptada</span>
         </div>
@@ -399,19 +403,19 @@
         </div>
 
         <div class="calculator-card">
-          <h4>&#127970; Calculadora de cobertura</h4>
+          <h4><span aria-hidden="true">&#127970;</span> Calculadora de cobertura</h4>
           <div class="calc-inputs">
             <div>
               <label for="personas">Personas</label>
-              <input type="number" id="personas" value="120" />
+              <input type="number" id="personas" value="120" min="1" inputmode="numeric" />
             </div>
             <div>
               <label for="zonas">Zonas</label>
-              <input type="number" id="zonas" value="4" />
+              <input type="number" id="zonas" value="4" min="1" inputmode="numeric" />
             </div>
           </div>
-          <div class="calc-result">
-            <span class="big-number">30</span>
+          <div class="calc-result" role="status" aria-live="polite">
+            <span class="big-number" id="calc-resultado">30</span>
             <span class="result-label">personas por zona<br />en promedio</span>
           </div>
           <p class="calc-disclaimer">
@@ -453,20 +457,30 @@
     </div>
   </section>
 
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span class="brand-name">AlertaVibra<span class="dot">.</span></span>
+      <p>Proyecto académico · HCI for UX Design (UPC). Entorno demostrativo, sin conexión a sistemas de emergencia.</p>
+      <a href="#contenido">Volver al inicio <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+
   <!-- MODAL DE INSCRIPCIÓN / DEMO -->
-  <div id="modal-inscripcion" class="modal-backdrop">
+  <div id="modal-inscripcion" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-inscripcion-titulo">
     <div class="modal-card">
-      <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
-      <div class="modal-logo">|||</div>
-      <h3>Sé parte de AlertaVibra.</h3>
+      <a href="#" class="modal-close" aria-label="Cerrar ventana de inscripción"><span aria-hidden="true">&times;</span></a>
+      <div class="modal-logo" aria-hidden="true">|||</div>
+      <h3 id="modal-inscripcion-titulo">Sé parte de AlertaVibra.</h3>
       <p>Déjanos tus datos para solicitar una demo y probar la experiencia de inscripción.</p>
 
       <form class="modal-form" action="confirmacion.html" method="get">
         <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required />
 
         <label for="correo">Correo electrónico</label>
-        <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required />
+        <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" autocomplete="email" required />
 
         <label class="checkbox-row">
           <input type="checkbox" required />
@@ -483,9 +497,9 @@
   <!-- VENTANA EMERGENTE DE AYUDA (AUTORIDADES CORRESPONDIENTES) -->
   <div id="modal-ayuda" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-ayuda-titulo">
     <div class="modal-card modal-emergency">
-      <button type="button" id="close-modal-ayuda" class="modal-close-btn" aria-label="Cerrar">&times;</button>
+      <button type="button" id="close-modal-ayuda" class="modal-close-btn" aria-label="Cerrar ventana de ayuda"><span aria-hidden="true">&times;</span></button>
       <div class="emergency-icon-circle" aria-hidden="true">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
         </svg>
       </div>
@@ -495,7 +509,7 @@
         Se ha compartido tu ubicación actual y alerta de asistencia prioritaria con los equipos de emergencia y tus contactos de confianza.
       </p>
       <div class="emergency-status-pill">
-        <span class="pulse-dot"></span> Conectando con central de emergencias (Demo)
+        <span class="pulse-dot" aria-hidden="true"></span> Conectando con central de emergencias (Demo)
       </div>
       <button type="button" id="btn-cerrar-ayuda" class="btn btn-dark btn-full">
         Entendido, cerrar ventana
