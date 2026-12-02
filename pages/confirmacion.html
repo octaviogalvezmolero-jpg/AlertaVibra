@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmación de registro — AlertaVibra.</title>
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="10" x2="4" y2="14"></line>
+            <line x1="8" y1="7" x2="8" y2="17"></line>
+            <line x1="12" y1="4" x2="12" y2="20"></line>
+            <line x1="16" y1="7" x2="16" y2="17"></line>
+            <line x1="20" y1="10" x2="20" y2="14"></line>
+          </svg>
+        </span>
+        <span class="brand-name">AlertaVibra<span class="dot">.</span></span>
+      </a>
+
+      <a href="index.html" class="btn btn-dark">
+        &larr; Ir a la página principal
+      </a>
+    </div>
+  </header>
+
+  <!-- PANTALLA DE CONFIRMACIÓN -->
+  <main class="confirm-section">
+    <div class="container">
+      <div class="confirm-card">
+        <div class="check-circle-large" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <span class="eyebrow-teal">SOLICITUD DE DEMO RECIBIDA</span>
+        <h1>Tu información ha sido registrada.</h1>
+        <p id="confirm-message" class="confirm-desc">
+          Hemos recibido tus datos de demostración correctamente. Pronto nos pondremos en contacto contigo para mostrarte cómo AlertaVibra transforma la seguridad inclusiva.
+        </p>
+
+        <div id="confirm-summary" class="confirm-summary is-hidden">
+          <div><strong>Nombre:</strong> <span id="user-name"></span></div>
+          <div><strong>Correo electrónico:</strong> <span id="user-email"></span></div>
+        </div>
+
+        <div class="status-pill-recorded confirm-pill">
+          <span class="status-dot"></span> Registro completado en esta demo
+        </div>
+
+        <div class="confirm-actions">
+          <a href="index.html" class="btn btn-dark btn-lg">
+            &larr; Volver a la página principal
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <script src="../js/main.js"></script>
+
+</body>
+</html>

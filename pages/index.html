@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlertaVibra. — Tecnología de alertas inclusivas</title>
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="10" x2="4" y2="14"></line>
+            <line x1="8" y1="7" x2="8" y2="17"></line>
+            <line x1="12" y1="4" x2="12" y2="20"></line>
+            <line x1="16" y1="7" x2="16" y2="17"></line>
+            <line x1="20" y1="10" x2="20" y2="14"></line>
+          </svg>
+        </span>
+        <span class="brand-name">AlertaVibra<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#para-quien">Para quién</a>
+        <a href="#simulador">Tipos de alerta</a>
+        <a href="#compatibilidad">Compatibilidad</a>
+        <a href="#instituciones">Instituciones</a>
+      </nav>
+
+      <a href="#simulador" class="btn btn-dark">
+        Probar simulador <span>&rarr;</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">
+          <span class="badge-dot"></span> TECNOLOGÍA QUE INCLUYE
+        </div>
+        <h1>La seguridad no debería depender de <span class="text-accent">escuchar.</span></h1>
+        <p class="hero-subtitle">
+          Las emergencias se sienten. AlertaVibra transforma las alertas en vibraciones y señales visuales, para que nadie se quede sin saber qué hacer.
+        </p>
+        <div class="hero-actions">
+          <a href="#simulador" class="btn btn-dark btn-lg">
+            Experimenta una alerta <span>&rarr;</span>
+          </a>
+          <a href="#como-funciona" class="btn-link">
+            <span class="play-icon">&#9654;</span> Así funciona
+          </a>
+        </div>
+        <p class="hero-footnote">
+          &#128737; Diseñado para personas. Pensado para todos.
+        </p>
+      </div>
+
+      <!-- MOCKUP DEL TELÉFONO Y TARJETAS FLOTANTES -->
+      <div class="hero-visual">
+        <div class="orbit-ring"></div>
+
+        <!-- Tarjeta flotante izquierda -->
+        <div class="floating-card card-left">
+          <div class="fc-icon">{0}</div>
+          <div>
+            <strong>Una alerta que sientes</strong>
+            <span>Vibraciones personalizadas</span>
+          </div>
+          <div class="mini-bars">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-status">
+            <span>9:41</span>
+            <span>••••</span>
+          </div>
+          <div class="phone-header">
+            <span class="phone-brand">||| AlertaVibra</span>
+            <span class="phone-tag">Sismo</span>
+          </div>
+          <div class="phone-body">
+            <div class="alert-circle warning">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
+                <polyline points="2 12 6 12 9 6 13 18 16 12 22 12"></polyline>
+              </svg>
+            </div>
+            <span class="phone-kicker">ALERTA DE EMERGENCIA</span>
+            <h3>Sismo detectado</h3>
+            <p>Mantén la calma.<br />Ve a una zona de seguridad.</p>
+
+            <div class="wave-bars">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <small class="wave-caption">Patrón de vibración: Sismo</small>
+
+            <div class="location-pill">● Campus Central - Zona A</div>
+
+            <button type="button" class="phone-btn-safe">&#10003; Estoy a salvo</button>
+            <button type="button" class="phone-btn-help">Necesito ayuda</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta flotante derecha -->
+        <div class="floating-card card-right">
+          <div class="fc-icon green">&#10003;</div>
+          <div>
+            <strong>Conectados, más seguros</strong>
+            <span>Tu tranquilidad también llega a ellos</span>
+          </div>
+        </div>
+
+        <div class="bottom-pill">● Una señal. Muchas formas de percibirla.</div>
+      </div>
+    </div>
+
+    <!-- BARRA DE CARACTERÍSTICAS INFERIOR DEL HERO -->
+    <div class="hero-bar">
+      <div class="container hero-bar-grid">
+        <span class="bar-label">ACCESIBILIDAD DESDE EL PRIMER MOMENTO</span>
+        <div class="bar-item">{0} Alertas hápticas</div>
+        <div class="bar-item">&#128065; Señales visuales</div>
+        <div class="bar-item">&#128101; Contactos de confianza</div>
+        <div class="bar-item">&#127970; Entornos inclusivos</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN SIMULADOR INTERACTIVO (FONDO OSCURO) -->
+  <section id="simulador" class="simulator-section">
+    <div class="container simulator-grid">
+      <div class="simulator-controls">
+        <span class="eyebrow-mint">NO SOLO LO IMAGINES. EXPERIMÉNTALO.</span>
+        <h2>Una pequeña prueba.<br />Una gran diferencia.</h2>
+        <p class="sim-desc">
+          Explora cómo se recibe una alerta y cómo tu respuesta conecta con quienes te cuidan.
+        </p>
+        <p class="sim-note">&#128737; Simulación segura. No activa alarmas reales ni envía notificaciones.</p>
+
+        <!-- Pestañas -->
+        <div class="sim-tabs">
+          <button type="button" class="tab active" data-profile="PERSONAL">Personal</button>
+          <button type="button" class="tab" data-profile="FAMILIAR">Familiar</button>
+          <button type="button" class="tab" data-profile="INSTITUCIÓN">Institución</button>
+        </div>
+
+        <div class="form-group">
+          <label for="emergency-type">Tipo de emergencia</label>
+          <select id="emergency-type" class="dark-select">
+            <option value="sismo" selected>Sismo</option>
+            <option value="incendio">Incendio</option>
+            <option value="evacuacion">Evacuación</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="intensity">Intensidad simulada</label>
+            <select id="intensity" class="dark-select">
+              <option value="baja">Baja</option>
+              <option value="media" selected>Media</option>
+              <option value="alta">Alta</option>
+            </select>
+          </div>
+          <label class="toggle-wrap" for="night-mode">
+            <span class="toggle-label">&#9790; Modo nocturno</span>
+            <span class="switch">
+              <input type="checkbox" id="night-mode" />
+              <span class="slider"></span>
+            </span>
+          </label>
+        </div>
+
+        <button type="button" id="btn-repetir-sim" class="btn btn-mint btn-lg">
+          Repetir simulación <span>&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Pantalla de Vista Previa del Simulador -->
+      <div class="simulator-preview">
+        <div id="sim-preview-card" class="sim-card">
+          <div class="sim-card-top">
+            <span>||| AlertaVibra</span>
+            <span id="sim-profile-tag" class="sim-tag">SIMULADOR · PERSONAL</span>
+          </div>
+
+          <!-- VISTA 1: ALERTA ACTIVA -->
+          <div id="sim-state-alert" class="sim-card-body">
+            <div class="alert-circle warning large">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#b4833e" stroke-width="2">
+                <polyline points="2 12 6 12 9 6 13 18 16 12 22 12"></polyline>
+              </svg>
+            </div>
+            <span class="phone-kicker">ALERTA DE PRUEBA</span>
+            <h3 id="sim-alert-title">Alerta de sismo</h3>
+            <p id="sim-alert-desc">Aléjate de ventanas y objetos que puedan caer. Ubícate en una zona de seguridad.</p>
+
+            <div class="wave-bars large">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <small id="sim-wave-caption" class="wave-caption">Tres pulsos largos · Intensidad media</small>
+
+            <button type="button" id="btn-estoy-a-salvo" class="phone-btn-safe wide">&#10003; Estoy a salvo</button>
+            <button type="button" id="btn-necesito-ayuda" class="phone-btn-help danger">Necesito ayuda</button>
+          </div>
+
+          <!-- VISTA 2: CONFIRMACIÓN ESTOY A SALVO (CHECK GRANDE) -->
+          <div id="sim-state-safe" class="sim-card-body is-hidden">
+            <div class="check-circle-large" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <span class="phone-kicker">CONFIRMACIÓN DE ESTADO</span>
+            <h3>Estoy a salvo</h3>
+            <p>Tu estado de prueba está disponible en las vistas Familiar e Institución.</p>
+            <div class="status-pill-recorded">
+              <span class="status-dot"></span> Respuesta registrada en esta demo
+            </div>
+          </div>
+
+          <div class="sim-card-footer">
+            &#128737; Entorno demostrativo · Sin conexión a sistemas de emergencia
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CÓMO FUNCIONA (3 PASOS) -->
+  <section id="como-funciona" class="steps-section">
+    <div class="container">
+      <div class="steps-header">
+        <div>
+          <span class="eyebrow-teal">SIMPLE POR FUERA. INTELIGENTE POR DENTRO.</span>
+          <h2>Una alerta. Tres pasos.<br /><span class="text-muted">Todos conectados.</span></h2>
+        </div>
+        <p class="steps-side-note">
+          Entre una emergencia y tu respuesta, la información hace la diferencia.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">&#128241;</div>
+            <span class="step-num">01</span>
+          </div>
+          <h3>Recibe la señal</h3>
+          <p>La alerta de tu institución llega a tu dispositivo en el momento en que se activa.</p>
+          <div class="step-footer">&#10003; Información en tiempo real</div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">{0}</div>
+            <span class="step-num">02</span>
+          </div>
+          <h3>Siéntela a tu manera</h3>
+          <p>Vibraciones y señales visuales diferentes para cada emergencia, adaptadas a ti.</p>
+          <div class="step-footer">&#10003; Tu alerta, tu configuración</div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">&#128737;</div>
+            <span class="step-num">03</span>
+          </div>
+          <h3>Responde y conecta</h3>
+          <p>Confirma que estás a salvo o pide ayuda. Tu institución y tus contactos sabrán cómo estás.</p>
+          <div class="step-footer">&#10003; La tranquilidad se comparte</div>
+        </article>
+      </div>
+
+      <div class="info-banner">
+        <div>
+          <strong>&#128065; Más allá del sonido</strong> &nbsp; Una alarma tradicional se escucha. <strong>AlertaVibra también se ve y se siente.</strong>
+        </div>
+        <a href="#simulador" class="banner-link">Descubre la diferencia &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PARA QUIÉN -->
+  <section id="para-quien" class="compat-section">
+    <div class="container">
+      <div class="steps-header">
+        <div>
+          <span class="eyebrow-teal">INCLUSIÓN EN CADA ESCENARIO</span>
+          <h2>Diseñado para personas.<br /><span class="text-muted">Pensado para todos.</span></h2>
+        </div>
+        <p class="steps-side-note">
+          AlertaVibra adapta la comunicación de emergencia según el rol de cada persona dentro de la red de cuidado.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">{0}</div>
+            <span class="step-num">01</span>
+          </div>
+          <h3>Personas sordas o con baja audición</h3>
+          <p>Reciben alertas mediante patrones de vibración diferenciados e indicadores visuales claros, sin depender de alarmas sonoras para actuar a tiempo.</p>
+          <div class="step-footer">&#10003; Autonomía y respuesta rápida</div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">&#128101;</div>
+            <span class="step-num">02</span>
+          </div>
+          <h3>Familias y contactos de confianza</h3>
+          <p>Reciben confirmación inmediata cuando marcas que estás a salvo o envías una solicitud de ayuda durante una situación de riesgo.</p>
+          <div class="step-footer">&#10003; Tranquilidad compartida</div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-top">
+            <div class="step-icon">&#127970;</div>
+            <span class="step-num">03</span>
+          </div>
+          <h3>Instituciones y espacios seguros</h3>
+          <p>Universidades, oficinas y centros públicos que integran protocolos de evacuación accesibles para garantizar que nadie quede desinformado.</p>
+          <div class="step-footer">&#10003; Protocolos sin barreras</div>
+        </article>
+      </div>
+
+      <div class="info-banner">
+        <div>
+          <strong>&#128101; Tres vistas conectadas</strong> &nbsp; Explora cómo interactúan los perfiles <strong>Personal, Familiar e Institución</strong> en tiempo real.
+        </div>
+        <a href="#simulador" class="banner-link">Probar en el simulador &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN COMPATIBILIDAD -->
+  <section id="compatibilidad" class="compat-section">
+    <div class="container compat-grid">
+      <div class="compat-info">
+        <span class="eyebrow-teal">SE ADAPTA A TU DÍA A DÍA</span>
+        <h2>Tu teléfono.<br />Una nueva forma de estar conectado.</h2>
+        <p>
+          La propuesta contempla móviles Android e iOS, accesorios hápticos y luces inteligentes. La disponibilidad y compatibilidad están sujetas a validación.
+        </p>
+        <a href="#modal-inscripcion" class="text-cta">Avísame cuando esté disponible &rarr;</a>
+      </div>
+
+      <div class="compat-cards">
+        <div class="mini-card">
+          <div class="mini-icon">&#128241;</div>
+          <h4>Android e iOS</h4>
+          <span>Aplicación en desarrollo</span>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">{0}</div>
+          <h4>Accesorios hápticos</h4>
+          <span>Compatibilidad por confirmar</span>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">&#128065;</div>
+          <h4>Luces inteligentes</h4>
+          <span>Integración prevista</span>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">&#9790;</div>
+          <h4>Modo nocturno</h4>
+          <span>Una experiencia adaptada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN INSTITUCIONES Y CALCULADORA DE COBERTURA -->
+  <section id="instituciones" class="institutions-section">
+    <div class="container">
+      <div class="inst-box">
+        <div class="inst-text">
+          <span class="eyebrow-teal">ESPACIOS SEGUROS. SIN EXCEPCIONES.</span>
+          <h2>La inclusión también es parte de tu protocolo.</h2>
+          <p>
+            Explora una cobertura orientativa para tu institución y conversemos sobre una experiencia accesible.
+          </p>
+          <a href="#modal-inscripcion" class="btn btn-dark btn-lg">
+            Solicitar una demo <span>&rarr;</span>
+          </a>
+        </div>
+
+        <div class="calculator-card">
+          <h4>&#127970; Calculadora de cobertura</h4>
+          <div class="calc-inputs">
+            <div>
+              <label for="personas">Personas</label>
+              <input type="number" id="personas" value="120" />
+            </div>
+            <div>
+              <label for="zonas">Zonas</label>
+              <input type="number" id="zonas" value="4" />
+            </div>
+          </div>
+          <div class="calc-result">
+            <span class="big-number">30</span>
+            <span class="result-label">personas por zona<br />en promedio</span>
+          </div>
+          <p class="calc-disclaimer">
+            Estimación de distribución, no una garantía de cobertura. Requiere evaluación técnica de cada sede.
+          </p>
+          <details class="calc-details">
+            <summary>&#9656; Guía de evacuación inclusiva</summary>
+            <p>Incluye señalización visual sincronizada y confirmación individual por zona segura.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PREGUNTAS FRECUENTES -->
+  <section class="faq-section">
+    <div class="container faq-grid">
+      <div>
+        <span class="eyebrow-teal">RESOLVEMOS TUS DUDAS</span>
+        <h2>¿Alguna pregunta?</h2>
+        <p class="faq-sub">Las respuestas esenciales para entender cómo funciona AlertaVibra.</p>
+        <a href="#modal-inscripcion" class="text-cta">Estamos para escucharte &rarr;</a>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>¿AlertaVibra reemplaza las alarmas tradicionales?</summary>
+          <p>No. AlertaVibra complementa las alarmas sonoras tradicionales añadiendo canales visuales y hápticos para que ninguna persona quede excluida durante una emergencia.</p>
+        </details>
+        <details>
+          <summary>¿Necesito dispositivos adicionales?</summary>
+          <p>Funciona directamente con las capacidades de vibración y pantalla de tu teléfono inteligente, con soporte previsto para relojes y luces inteligentes.</p>
+        </details>
+        <details>
+          <summary>¿Cómo funciona si estoy durmiendo o sin mirar el teléfono?</summary>
+          <p>Utiliza patrones de vibración prolongados de alta intensidad, destellos de pantalla y sincronización con iluminación ambiental.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE INSCRIPCIÓN / DEMO -->
+  <div id="modal-inscripcion" class="modal-backdrop">
+    <div class="modal-card">
+      <a href="#" class="modal-close" aria-label="Cerrar">&times;</a>
+      <div class="modal-logo">|||</div>
+      <h3>Sé parte de AlertaVibra.</h3>
+      <p>Déjanos tus datos para solicitar una demo y probar la experiencia de inscripción.</p>
+
+      <form class="modal-form" action="confirmacion.html" method="get">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required />
+
+        <label class="checkbox-row">
+          <input type="checkbox" required />
+          <span>Entiendo que este formulario es una demostración y no genera una solicitud real.</span>
+        </label>
+
+        <button type="submit" class="btn btn-dark btn-full">
+          Solicitar demo <span>&rarr;</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VENTANA EMERGENTE DE AYUDA (AUTORIDADES CORRESPONDIENTES) -->
+  <div id="modal-ayuda" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-ayuda-titulo">
+    <div class="modal-card modal-emergency">
+      <button type="button" id="close-modal-ayuda" class="modal-close-btn" aria-label="Cerrar">&times;</button>
+      <div class="emergency-icon-circle" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </div>
+      <span class="emergency-kicker">SOLICITUD DE AUXILIO ACTIVADA</span>
+      <h3 id="modal-ayuda-titulo">Estamos llamando a las autoridades correspondientes</h3>
+      <p>
+        Se ha compartido tu ubicación actual y alerta de asistencia prioritaria con los equipos de emergencia y tus contactos de confianza.
+      </p>
+      <div class="emergency-status-pill">
+        <span class="pulse-dot"></span> Conectando con central de emergencias (Demo)
+      </div>
+      <button type="button" id="btn-cerrar-ayuda" class="btn btn-dark btn-full">
+        Entendido, cerrar ventana
+      </button>
+    </div>
+  </div>
+
+
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
