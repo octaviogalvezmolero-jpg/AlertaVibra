@@ -41,16 +41,16 @@
 
   --text-primary: #142521;
   --text-secondary: #586964;
-  --text-muted: #8a9994;
+  --text-muted: #5f716b;
   --text-light: #f4f8f6;
 
-  --accent-teal: #1d8a75;
+  --accent-teal: #167563;
   --accent-mint: #cdeedc;
   --accent-mint-hover: #bce5cf;
   --warning-bg: #f9ebd6;
-  --warning-text: #b4833e;
+  --warning-text: #8a6122;
   --danger-bg: #fdeceb;
-  --danger-text: #c9584c;
+  --danger-text: #a8382d;
 
   --border-light: #e2e9e5;
   --shadow-soft: 0 12px 32px rgba(20, 37, 33, 0.06);
@@ -618,7 +618,7 @@ body {
 
 .sim-note {
   font-size: 0.82rem;
-  color: #89a19a;
+  color: #a9bfb8;
   margin-bottom: 32px;
 }
 
@@ -632,7 +632,7 @@ body {
 .sim-tabs .tab {
   background: none;
   border: none;
-  color: #89a19a;
+  color: #a9bfb8;
   font-size: 0.92rem;
   font-weight: 600;
   padding-bottom: 12px;
@@ -1448,5 +1448,143 @@ body {
 
   .card-right {
     right: 0;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+   ========================================= */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -64px;
+  z-index: 300;
+  background: var(--bg-dark-forest);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Foco visible para navegación con teclado */
+:focus-visible {
+  outline: 3px solid var(--accent-teal);
+  outline-offset: 3px;
+}
+
+.simulator-section :focus-visible,
+.btn-dark:focus-visible,
+.skip-link:focus-visible {
+  outline-color: var(--accent-mint);
+}
+
+.btn-dark:focus-visible {
+  outline-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px #ffffff;
+}
+
+.switch input:focus-visible + .slider {
+  outline: 3px solid var(--accent-mint);
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Iconos SVG dentro de contenedores de icono */
+.fc-icon svg,
+.step-icon svg,
+.mini-icon svg {
+  display: block;
+}
+
+.bar-item svg {
+  vertical-align: -3px;
+  margin-right: 4px;
+}
+
+/* Objetivos táctiles mínimos */
+.modal-close,
+.modal-close-btn {
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  top: 12px;
+  right: 14px;
+}
+
+.sim-tabs .tab {
+  min-height: 44px;
+  padding-top: 8px;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Pie de página */
+.site-footer {
+  border-top: 1px solid var(--border-light);
+  background: var(--bg-soft-sage);
+  padding: 32px 0;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  flex-wrap: wrap;
+}
+
+.footer-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  flex: 1 1 320px;
+}
+
+.footer-content a {
+  color: var(--accent-teal);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Menos movimiento para quien lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Modo de alto contraste del sistema */
+@media (forced-colors: active) {
+  .slider,
+  .sim-tabs .tab.active {
+    border: 2px solid ButtonText;
   }
 }
